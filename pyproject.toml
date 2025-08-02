@@ -1,0 +1,14 @@
+[project]
+name = "python-template"
+version = "0.1.0"
+description = ""
+authors = ["Your Name <you@example.com>"]
+requires-python = ">=3.11"
+dependencies = [
+    "aioredis>=2.0.1",
+    "fastapi>=0.116.1",
+    "motor>=3.7.1",
+    "pydantic>=2.11.7",
+    "pymongo>=4.13.2",
+    "uvicorn>=0.35.0",
+]
